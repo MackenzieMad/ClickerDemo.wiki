@@ -1,11 +1,12 @@
 Welcome to the ClickerDemo wiki!
-Who?
+
+# Who?
 I'm Mackenzie otherwise known as MackenzieMad. I'm a Computer Science student, with a pension for breaking code, finding edge cases, and testing frameworks. I want to know how things work, I need to know.
 
-What?
+# What?
 A simple-ish Incremental clicker concept.
 
-Why?
+# Why?
 This is my first foray into the Windows Presentation Foundation UI framework.
 I'm bringing over my knowledge of WinForms and .NET to this new framework to see what is possible, while learning new ways to excite users through dynamic interaction.
 
